@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "runner1": "npx playwright test example3.spec.js --project=chromium"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -13,3 +15,4 @@
     "@types/node": "^26.6.11"
   }
 }
+
